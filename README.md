@@ -135,7 +135,7 @@ import { createAuthio } from "@useauthio/vue";
 
 app.use(
   createAuthio({
-    apiUrl: "https://auth-api.authio.com",
+    apiUrl: "https://identity.authio.com",
     projectId: "proj_...",
     // optional:
     storage: "memory",          // | "localStorage" | "sessionStorage" | "none"
@@ -313,13 +313,13 @@ Add your Authio API origin to `connect-src`:
 ```http
 Content-Security-Policy:
   default-src 'self';
-  connect-src 'self' https://auth-api.authio.com;
+  connect-src 'self' https://identity.authio.com;
   script-src 'self';
   style-src 'self' 'unsafe-inline';
 ```
 
 If you run a self-hosted auth-core, replace
-`https://auth-api.authio.com` with your tenant's URL. The SDK only
+`https://identity.authio.com` with your tenant's URL. The SDK only
 hits one host (`apiUrl`) — never any third party.
 
 ---

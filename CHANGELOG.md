@@ -4,6 +4,20 @@ All notable changes to `@useauthio/vue` are documented here. The format
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.2.4] — 2026-12-27
+
+### Fixed
+- **Sign-in now completes in production.** The default token issuer was
+  `https://api.authio.com`, but Authio's tokens are issued by
+  `https://identity.authio.com`, so every production token was rejected
+  unless `jwtIssuer` was set. If you set `jwtIssuer` to work around this,
+  you can remove it.
+
+### Changed
+- The README and example use `https://identity.authio.com` as `apiUrl`.
+  `https://auth-api.authio.com` keeps working. If you switch, update
+  `connect-src` in your Content-Security-Policy too.
+
 ## [0.2.2] — 2026-06-13
 
 ### Fixed

@@ -51,7 +51,7 @@ function base64UrlDecode(input: string): string {
   return Buffer.from(s, "base64").toString("utf8");
 }
 
-const DEFAULT_ISSUER = "https://api.authio.com";
+const DEFAULT_ISSUER = "https://identity.authio.com";
 const DEFAULT_AUDIENCE = "authio";
 
 /**
